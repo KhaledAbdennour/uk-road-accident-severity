@@ -1,0 +1,14 @@
+# Data files
+last 5 years dataset/
+DataPreProcessing/merged_accidents_data.csv
+Classification/cleaned_accidents_data.csv
+Classification/feature_importance_baseline.csv
+Classification/feature_selection_results.csv
+Classification/final_model_feature_importance.csv
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
